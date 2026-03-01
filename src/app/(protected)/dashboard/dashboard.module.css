@@ -1,0 +1,32 @@
+.pageHead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.accountGrid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.acctCard {
+    min-height: 200px;
+}
+
+.acctBtn {
+    padding: 7px 14px;
+    border-radius: 100px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s;
+}
+
+.acctBtn:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
